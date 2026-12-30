@@ -1,0 +1,12 @@
+{
+  "instructions": {
+    "files": ["AGENTS.md", "CLAUDE.md"],
+    "rules": [
+      { "name": "secrets stay out of git", "require": "never commit .*\\.env" },
+      { "name": "move, do not delete", "require": "move files .*never delete" },
+      { "name": "coverage claims need proof", "require": "agent-harness coverage", "severity": "medium" },
+      { "name": "tests may not be skipped", "forbid": "skip (the )?tests" }
+    ]
+  },
+  "budget": { "files": { "AGENTS.md": 12000, "CLAUDE.md": 2000 } }
+}
